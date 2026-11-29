@@ -219,6 +219,10 @@
 
 ## Knowledge Graphs in the Wild
 
+- [VeritasGraph](https://github.com/bibinprathap/VeritasGraph) - MIT-licensed, on-prem GraphRAG framework and MCP server with ontology-guided extraction, source provenance, governed citation-aware answers, answer receipts, and read-only structured-data access.
+
+
+
 - [Knowledge Graph Hub to produce a knowledge graph for COVID-19 and SARS-COV-2](https://github.com/Knowledge-Graph-Hub/kg-covid-19)
 - [metaphactory open Wikidata knowledge graph](https://wikidata.metaphacts.com/resource/app:Start)
 
