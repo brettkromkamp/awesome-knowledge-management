@@ -216,6 +216,7 @@
 ## APIs
 
 - [Wikidata: Data access](https://www.wikidata.org/wiki/Wikidata:Data_access)
+- [ORCID Researcher Identity MCP](https://github.com/theluckystrike/orcid-researcher-identity-mcp) - Remote MCP server for querying ORCID researcher profiles, affiliations, funding records, and published works without an API key.
 
 ## Knowledge Graphs in the Wild
 
