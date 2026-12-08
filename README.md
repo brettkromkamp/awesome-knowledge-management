@@ -212,6 +212,7 @@
 - [Argdown](https://argdown.org/) - A Visual Studio Code extension (and command-line tool) for argument mapping using a Markdown-like syntax.
 - [Splitgraph](https://www.splitgraph.com/) - A data versioning and management system for PostgreSQL that allows you to merge multiple data sources (and live APIs) and surface them through a single PostgreSQL database.
 - [Remarkable Wiki](https://github.com/mrjazz/remarkable) - A lightweight and functional read-only wiki. Supports wiki links. Could be used as web representation of Foam notes. [Demo](https://remarkablewiki.herokuapp.com/).
+- [Mosaix](https://github.com/mosaix-format/spec) - An open format and Python library that turn a folder of Markdown notes into a queryable knowledge base: atomic notes, typed relations, recorded contradictions, and an MCP server for agents.
 
 ## APIs
 
