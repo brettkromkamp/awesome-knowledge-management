@@ -241,6 +241,7 @@
 - [A Visual Survey of Text Visualization Techniques](https://textvis.lnu.se/)
 - [Visualizing Group Structures in Graphs](http://groups-in-graphs.corinna-vehlow.com/)
 - [ArchiveBox](https://github.com/pirate/ArchiveBox) - An open source self-hosted internet archiving solution.
+- [Trigpillar](https://collection.trigpillar.com/) - An independently published knowledge base where every important claim carries its source and how far it has been checked.
 
 ## Up and Coming
 
