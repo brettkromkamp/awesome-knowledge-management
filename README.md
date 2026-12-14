@@ -169,6 +169,7 @@
 - [Verified Memory Vault](https://github.com/secondbrainstarter/verified-memory-vault) - An open-source Obsidian-based agent memory system: plain Markdown memory files with a deterministic Python linter (`memory_check.py`) that scores hygiene, and a git pre-commit hook guarding against mass deletions by the agent itself.
 - [file2markdown](https://www.file2markdown.ai/) - A browser-based converter that turns PDF, DOCX, PPTX, XLSX, HTML, EPUB and web pages into clean Markdown for your vault; free tier, MCP server for AI assistants.
 - [Mnemosyne OS](https://mnemosyne-os.io) - A desktop control room for AI memory: your files and conversations become searchable memory in vaults separated by domain, retrieved locally with BM25 fused with vector search, and you decide which vaults a given model is allowed to read. Windows, macOS, Linux.
+- [Obsidian Business OS](https://github.com/incredible-one/obsidian-business-os) - Open-source (MIT) Obsidian starter vault for company operations (company rules, rate card, client accounts, active projects, overdue invoices, month-end close, routines, and templates) in plain local Markdown, designed to work standalone or alongside human-in-the-loop AI agents.
 ## Semantic Web and RDF Ecosystem
 
 - [Apache Jena](https://jena.apache.org/) - Open-source Java framework for building RDF-based semantic web and linked data applications.
