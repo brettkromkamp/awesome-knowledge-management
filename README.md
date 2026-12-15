@@ -221,6 +221,7 @@
 
 - [Knowledge Graph Hub to produce a knowledge graph for COVID-19 and SARS-COV-2](https://github.com/Knowledge-Graph-Hub/kg-covid-19)
 - [metaphactory open Wikidata knowledge graph](https://wikidata.metaphacts.com/resource/app:Start)
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Open CC BY 4.0 multilingual medical knowledge directory (15 languages: 8 live site editions and 7 gateways) with a live 2-level medical knowledge graph (`/api/graph.json`), OpenAPI 3.1 search API, zero-auth Remote MCP server, and 5 agent skills.
 
 ## Related Awesome-Lists
 
