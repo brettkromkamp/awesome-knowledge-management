@@ -78,6 +78,7 @@
 ## Platforms, Applications and Tools
 
 - [Persona](https://github.com/jayamitkatariya/personacli) - Local-first personal workspace: notes, tasks and AI chat. Plain markdown files, no accounts, no cloud. MIT.
+- [Personal Markdown Library](https://github.com/Beig-Rules/Personal-Markdown-Library) - Local-first library over scattered Markdown folders: explainable Persian/English search, inbox classification with reasons, duplicate/missing/broken-link reports. Files stay where they are, fully offline. MIT.
 - [Contextualise](https://contextualise.dev/) - A tool particularly suited for organising information-heavy projects and activities consisting of unstructured and widely diverse data and information resources &mdash; structured thought.
 - [Roam](https://roamresearch.com/) - A note-taking tool for networked thought.
 - [Polar](https://getpolarized.io/) - A knowledge manager for web pages, textbooks, PDFs, to read and study with remotely.
