@@ -101,6 +101,7 @@
 - [Stemic](https://stemic.app/) - A visual thinking tool that helps understanding.
 - [Obsidian](https://obsidian.md/) - Commercial knowledge base software that works on top of a local folder of [Markdown](https://daringfireball.net/projects/markdown/syntax) files.
 - [Remio](https://remio.ai/) - A local-first personal knowledge base that pre-parses files, webpages, recordings, notes, emails, messages, and images into indexed and vector-retrievable context for faster search, synthesis, and AI agent workflows.
+- [Cue by Sophon](https://heycue.io/) - Voice-first desktop AI workspace for macOS and Windows combining dictation, bot-free meeting notes, cross-app knowledge capture, and optional on-device Gemma 4 support (featured in Google DeepMind Gemmaverse).
 - [Trilium Notes](https://github.com/zadam/trilium) - A hierarchical note taking application with a focus on building large personal knowledge bases.
 - [Golden](https://golden.com/) - A self-constructing knowledge platform using a combination of artificial and human intelligence.
 - [Relanote](https://relanote.com/) - A tool that combines both hierarchical and non-hierarchical note-taking with bi-directional linking.
