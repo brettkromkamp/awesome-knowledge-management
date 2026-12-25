@@ -241,6 +241,7 @@
 - [A Visual Survey of Text Visualization Techniques](https://textvis.lnu.se/)
 - [Visualizing Group Structures in Graphs](http://groups-in-graphs.corinna-vehlow.com/)
 - [ArchiveBox](https://github.com/pirate/ArchiveBox) - An open source self-hosted internet archiving solution.
+- [n8n Obsidian Daily Digest](https://github.com/lucasyurisolano-dev/n8n-obsidian-daily-digest) - Self-hosted `n8n` + Docker workflow that generates a daily AI-summarized Markdown digest into an Obsidian vault using free-tier AI APIs (Ollama, Gemini Free, OpenRouter `:free`).
 
 ## Up and Coming
 
