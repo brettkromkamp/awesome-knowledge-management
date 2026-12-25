@@ -83,6 +83,7 @@
 - [Polar](https://getpolarized.io/) - A knowledge manager for web pages, textbooks, PDFs, to read and study with remotely.
 - [Grakn](https://grakn.ai/) - An enterprise knowledge graph management system designed to scale.
 - [Notion](https://www.notion.so/) - An all-in-one workspace for your notes, tasks, wikis, and databases.
+- [ProjectManagementSoftware.app](https://projectmanagementsoftware.app/) - Independent directory comparing 30 commercial and open-source project management and workspace apps (including Notion, Linear, Asana, Plane, and OpenProject) with an interactive app finder.
 - [TiddlyWiki](https://tiddlywiki.com/) - A non-linear notebook for capturing, organising and sharing complex information.
 - [DMX - The Context Machine](https://dmx.berlin/dmx-context-machine)
 - [Knovigator](https://knovigator.com/) - A tool to create threads of your best search queries and search results which can subsequently be remixed into blog posts, Twitter threads, and multi dimensional, asynchronous conversation.
